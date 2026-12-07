@@ -191,6 +191,33 @@ HASIL AKHIR: SEMUA FILE KEMBALI IDENTIK ✅
 
 ---
 
+## Kompatibilitas dengan modul lain di proyek
+
+Sudah diuji dengan menaruh file modul ini **satu folder** bersama `stega.py`,
+`evaluasi.py`, `tes_cloud_drive.py`, dan `automatic_screenshot.py`:
+
+| Yang diuji | Hasil |
+|---|---|
+| Bentrok nama file | tidak ada |
+| Import semua modul berdampingan | OK |
+| 20 uji otomatis di folder gabungan | lulus semua |
+| `stega.py` embed/extract | OK, pesan kembali utuh |
+| `vault` lock/unlock di folder yang sama | OK, isi kembali identik |
+| Rantai stego → enkripsi → dekripsi → extract | OK, pesan tetap terbaca |
+
+Dua hal yang perlu diperhatikan kalau modul ini digabung:
+
+1. **Jangan menamai file dependensi `requirements.txt`.** Di proyek sudah ada
+   `requirements.txt` milik kelompok; file ini sengaja dinamai
+   `requirements-enkripsi.txt`. Kalau tertimpa, `numpy` hilang dan
+   `stega.py` / `evaluasi.py` langsung gagal diimpor.
+2. **Taruh semua `.py` di satu folder, jangan dijadikan subpackage.**
+   `vault.py` memakai `import crypto_core` (flat), sama seperti `stega.py`
+   yang `from evaluasi import ...`. Diimpor sebagai `enkripsi.vault` dari
+   folder induk akan gagal dengan `ModuleNotFoundError`.
+
+---
+
 ## Keterbatasan (tulis di PPT, jangan disembunyikan)
 
 | Aspek | Vault ini | VeraCrypt |

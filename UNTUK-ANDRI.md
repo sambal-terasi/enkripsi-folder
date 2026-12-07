@@ -48,7 +48,7 @@ Kalau mau lihat tampilannya: `python gui.py`
 | `demo.py` | demo otomatis, output siap di-screenshot |
 | `test_crypto.py` | 20 uji otomatis |
 | `README.md` | dokumentasi teknis + bahan PPT + tabel perbandingan VeraCrypt |
-| `requirements.txt` | dependensi (hanya `cryptography`) |
+| `requirements-enkripsi.txt` | dependensi (hanya `cryptography`) — namanya sengaja bukan `requirements.txt` supaya tidak menimpa punya kelompok |
 | `latihan-folder/` | folder contoh untuk latihan |
 
 `README.md` sudah memuat: cara kerja, tabel format `.vlt` 47 byte,

@@ -1,0 +1,15 @@
+# Kebutuhan library untuk modul enkripsi folder
+# Python 3.10 atau lebih baru
+#
+# Nama file sengaja BUKAN requirements.txt: di proyek ini sudah ada
+# requirements.txt milik kelompok (numpy, flask, scipy, ...). Kalau file ini
+# dinamai sama, menyalin folder akan menimpa punya kelompok dan modul
+# stega.py / evaluasi.py langsung mati karena numpy hilang.
+#
+# Cukup jalankan:  pip install cryptography
+# Atau gabungkan baris di bawah ke requirements.txt kelompok (isinya sudah ada).
+
+# Inti kriptografi (scrypt, HKDF, AES-256-GCM)
+cryptography>=42.0
+
+# tkinter sudah bawaan Python di Windows, tidak perlu di-install
