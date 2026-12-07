@@ -1,0 +1,2 @@
+Catatan latihan enkripsi folder.
+Coba kunci, lalu buka lagi dengan password yang sama.

@@ -1,0 +1,19 @@
+# Sisa enkripsi (jangan di-commit: isinya ciphertext & manifest rahasia)
+*.vlt
+.vault-manifest
+*.vlt.tmp
+.vault-manifest.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

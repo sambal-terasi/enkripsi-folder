@@ -1,0 +1,7 @@
+# Kebutuhan library untuk modul enkripsi folder
+# Python 3.10 atau lebih baru
+
+# Inti kriptografi (scrypt, HKDF, AES-256-GCM)
+cryptography>=42.0
+
+# tkinter sudah bawaan Python di Windows, tidak perlu di-install
