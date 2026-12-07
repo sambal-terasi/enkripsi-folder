@@ -17,3 +17,6 @@ venv/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Panduan pribadi (berisi path laptop sendiri) - tidak untuk repo publik
+PANDUAN.md
